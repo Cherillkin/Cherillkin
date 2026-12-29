@@ -1,10 +1,10 @@
-# Hi, I'm Klimenko Kirill (Cherillkin)
+<h1><img src="assets/cover.svg" width="100%" alt="Hi, I'm Klimenko Kirill (Cherillkin)"></h1>
 
 **Information Security student · Infrastructure Security · DevSecOps**
 
 I am building practical skills in securing IT infrastructure, administering systems, and automating security processes. My background in software development helps me approach security from both infrastructure and application perspectives.
 
-## Areas of focus
+## <img src="assets/focus.svg" width="22" height="22" alt=""> Areas of focus
 
 | Infrastructure Security | DevSecOps & Automation |
 | --- | --- |
@@ -13,7 +13,7 @@ I am building practical skills in securing IT infrastructure, administering syst
 | Identity and access management | Python, Bash and PowerShell |
 | Security monitoring and incident analysis | Automated security checks |
 
-## Selected projects
+## <img src="assets/projects.svg" width="22" height="22" alt=""> Selected projects
 
 | Project | Description |
 | --- | --- |
@@ -22,7 +22,7 @@ I am building practical skills in securing IT infrastructure, administering syst
 | [Processing-data-in-csv](https://github.com/Cherillkin/Processing-data-in-csv) | Python project for processing and organizing CSV data. |
 | [library-klimux](https://github.com/Cherillkin/library-klimux) | Web application project built with Next.js. |
 
-## Security engineering roadmap
+## <img src="assets/roadmap.svg" width="22" height="22" alt=""> Security engineering roadmap
 
 I am working toward a portfolio of reproducible, documented security labs:
 
@@ -34,7 +34,7 @@ I am working toward a portfolio of reproducible, documented security labs:
 - [ ] Container and Kubernetes security
 - [ ] Integrated enterprise security lab
 
-## How I approach engineering
+## <img src="assets/engineering.svg" width="22" height="22" alt=""> How I approach engineering
 
 - Understand the system and its security requirements.
 - Build and verify solutions in authorized lab environments.

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="196" viewBox="0 0 1040 196" role="img" aria-labelledby="title">
+  <title id="title">Hi, I'm Klimenko Kirill (Cherillkin)</title>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".25">
+      <stop stop-color="#0b1628"/><stop offset=".58" stop-color="#102348"/><stop offset="1" stop-color="#112e49"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#1b90c1" stop-opacity=".42"/><stop offset="1" stop-color="#206ba3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x2=".85" y2="1">
+      <stop stop-color="#91fff1"/><stop offset=".55" stop-color="#41dcd8"/><stop offset="1" stop-color="#7795ff"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".8" y2="1">
+      <stop stop-color="#166184"/><stop offset="1" stop-color="#142d5c"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.2" fill="#87c7ff" opacity=".21"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1040" height="196" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1040" height="196" fill="url(#night)"/>
+    <ellipse cx="842" cy="112" rx="273" ry="176" fill="url(#light)"/>
+    <path d="M555 0H1040V196H555Z" fill="url(#grid)"/>
+    <g fill="none" stroke="#528bda" stroke-width="1.8" opacity=".62">
+      <path d="M616 61h85l35 35h60M665 161h39l30-30h62M735 -4v34l31 31h30"/>
+      <path d="M892 63h22l29-29h106M894 106h59l29-29h65M911 131h31l29 29h80M718 206l33-33h27"/>
+    </g>
+    <g fill="none" stroke="#49dbd5" stroke-width="2" opacity=".8">
+      <path d="M660 114h43l18-18M775 40h-10l-16-16M922 88h16l24-24h24M932 148l28 28h48"/>
+    </g>
+    <g fill="#72ede1">
+      <circle cx="660" cy="114" r="4"/><circle cx="749" cy="24" r="4"/>
+      <circle cx="986" cy="64" r="4"/><circle cx="1008" cy="176" r="4"/>
+    </g>
+    <g fill="#7fa7ff"><circle cx="616" cy="61" r="3.5"/><circle cx="665" cy="161" r="3.5"/><circle cx="778" cy="173" r="3.5"/></g>
+    <g transform="translate(841 0)" stroke-linejoin="round">
+      <path d="M-89 143 0 106 89 143 0 180Z" fill="#11234b" stroke="#7296ff" stroke-width="2"/>
+      <path d="M-89 130 0 93 89 130 0 167Z" fill="#173f69" stroke="#4aa5ee" stroke-width="2"/>
+      <path d="M-89 117 0 80 89 117 0 154Z" fill="#145570" stroke="#62e6e2" stroke-width="2"/>
+      <path d="M-68 117 0 89 68 117 0 145Z" fill="#0c253f" opacity=".7"/>
+      <path d="M0 21Q24 38 53 41V74Q53 110 0 136Q-53 110 -53 74V41Q-24 38 0 21Z" fill="url(#glass)" stroke="url(#edge)" stroke-width="5"/>
+      <path d="M0 28Q23 43 46 47V74Q46 105 0 128Z" fill="#568bfc" opacity=".18"/>
+      <path d="M-21 75 -6 90 23 60" fill="none" stroke="#a1fff1" stroke-width="9" stroke-linecap="round"/>
+    </g>
+    <text x="50" y="76" font-family="Consolas, 'Liberation Mono', monospace" font-size="29" font-weight="bold" fill="#6aebdd">&gt;_ Cherillkin</text>
+    <text x="47" y="139" font-family="Arial, 'Liberation Sans', sans-serif" font-size="53" font-weight="bold" letter-spacing="-1.6" fill="#f3f8ff">Hi, I'm Klimenko Kirill</text>
+  </g>
+</svg>
